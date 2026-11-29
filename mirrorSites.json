@@ -589,11 +589,11 @@
           "url": "https://libertynet.rferlo2zxgv23tct66v45s5mecftol5vod3hf4rqbipfp46fqu2q56ad.onion"
         },
         {
-          "created_at": "2026-11-24T09:55:02.171227+00:00",
+          "created_at": "2026-11-29T13:29:02.721220+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-11-19T23:09:04.922434+00:00",
-          "url": "https://rferlpqqdomqsknje-qwfm6ov4uq-ey.a.run.app"
+          "updated_at": "2026-11-25T00:27:04.610394+00:00",
+          "url": "https://rferlzlzrevhkievj.global.ssl.fastly.net"
         }
       ],
       "main_domain": "libertynet.rferl.org"
