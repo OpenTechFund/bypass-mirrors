@@ -306,6 +306,13 @@
           "type": "eotk",
           "updated_at": "2026-12-02 21:04:04.243615+00:00",
           "url": "https://ekhokavkaza.rferlo2zxgv23tct66v45s5mecftol5vod3hf4rqbipfp46fqu2q56ad.onion"
+        },
+        {
+          "created_at": "2026-12-02T21:05:03.100935+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2026-12-02T21:05:03.100939+00:00",
+          "url": "https://dbgcdpi3w6djh.cloudfront.net"
         }
       ],
       "main_domain": "ekhokavkaza.rferl.org"
