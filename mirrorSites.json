@@ -301,6 +301,18 @@
     {
       "available_alternatives": [
         {
+          "created_at": "2026-12-02 21:04:04.243610+00:00",
+          "proto": "tor",
+          "type": "eotk",
+          "updated_at": "2026-12-02 21:04:04.243615+00:00",
+          "url": "https://ekhokavkaza.rferlo2zxgv23tct66v45s5mecftol5vod3hf4rqbipfp46fqu2q56ad.onion"
+        }
+      ],
+      "main_domain": "ekhokavkaza.rferl.org"
+    },
+    {
+      "available_alternatives": [
+        {
           "created_at": "2022-03-10 14:51:56.274799+00:00",
           "proto": "tor",
           "type": "eotk",
@@ -2669,11 +2681,11 @@
           "url": "https://www.votvot23gcn32pr24mkfypuct2vv45n6uu7i64grwgzvt3wcfefwo3ad.onion"
         },
         {
-          "created_at": "2026-12-02T17:47:02.681712+00:00",
+          "created_at": "2026-12-02T20:57:02.366765+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-02T17:45:04.281012+00:00",
-          "url": "https://votvotqmfkmxpgszq-ehcncxf9bvhrdbe0.z02.azurefd.net"
+          "updated_at": "2026-12-02T19:37:03.763103+00:00",
+          "url": "https://votvoyinymwaiqwju-qwfm6ov4uq-ey.a.run.app"
         }
       ],
       "main_domain": "votvot.tv"
