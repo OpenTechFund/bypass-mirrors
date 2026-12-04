@@ -72,11 +72,11 @@
           "url": "https://audio.rferlo2zxgv23tct66v45s5mecftol5vod3hf4rqbipfp46fqu2q56ad.onion"
         },
         {
-          "created_at": "2026-11-29T13:43:02.406118+00:00",
+          "created_at": "2026-12-04T15:29:02.155587+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-11-25T21:51:04.353497+00:00",
-          "url": "https://rferlblelnmnmzwla.global.ssl.fastly.net"
+          "updated_at": "2026-11-30T23:09:04.666803+00:00",
+          "url": "https://rferlrtvqvvxuljtg-qwfm6ov4uq-ey.a.run.app"
         }
       ],
       "main_domain": "audio.rferl.org"
