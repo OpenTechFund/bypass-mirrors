@@ -203,11 +203,11 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2026-11-29T09:31:03.022024+00:00",
+          "created_at": "2026-12-04T10:31:02.472450+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-11-27T21:49:05.233668+00:00",
-          "url": "https://websinaqnuztlilfw.global.ssl.fastly.net"
+          "updated_at": "2026-12-02T22:33:05.526912+00:00",
+          "url": "https://websibsqgoulqdutu.global.ssl.fastly.net"
         }
       ],
       "main_domain": "cdn.prod.website-files.com"
