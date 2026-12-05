@@ -384,11 +384,11 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2026-11-30T18:27:03.206277+00:00",
+          "created_at": "2026-12-05T18:49:02.729105+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-11-30T16:13:04.281359+00:00",
-          "url": "https://martindhunycaxmql.global.ssl.fastly.net"
+          "updated_at": "2026-12-05T18:47:04.281501+00:00",
+          "url": "https://martitruopakmzneb.global.ssl.fastly.net"
         }
       ],
       "main_domain": "gdb.martinoticias.com"
