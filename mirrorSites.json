@@ -681,11 +681,11 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2026-12-04T19:01:03.648237+00:00",
+          "created_at": "2026-12-09T20:47:03.168006+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-01T06:03:04.759303+00:00",
-          "url": "https://martixyiqeytkeruf.global.ssl.fastly.net"
+          "updated_at": "2026-12-06T07:47:04.356000+00:00",
+          "url": "https://martifuzdowylcsld.global.ssl.fastly.net"
         }
       ],
       "main_domain": "ocb-audio.martinoticias.com"
@@ -950,11 +950,11 @@
           "url": "https://rfe-video.rferlo2zxgv23tct66v45s5mecftol5vod3hf4rqbipfp46fqu2q56ad.onion"
         },
         {
-          "created_at": "2026-12-04T18:15:03.041559+00:00",
+          "created_at": "2026-12-09T20:39:02.884921+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-11-30T19:47:06.004916+00:00",
-          "url": "https://rferlvukuarmyqbnq.global.ssl.fastly.net"
+          "updated_at": "2026-12-05T21:49:05.946017+00:00",
+          "url": "https://rferljhvyvtuxbpjk.global.ssl.fastly.net"
         }
       ],
       "main_domain": "rfe-video.rferl.org"
@@ -2032,11 +2032,11 @@
           "url": "https://www.rfaorg4ob4vj6n45djaaxkkxye4wiwimucbkvzvdsvwf3ebw2ale77yd.onion"
         },
         {
-          "created_at": "2026-12-09T17:39:02.593869+00:00",
+          "created_at": "2026-12-09T20:43:03.121185+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-09T15:07:05.372902+00:00",
-          "url": "https://d6aqvm895lf8d.cloudfront.net"
+          "updated_at": "2026-12-09T18:11:04.875088+00:00",
+          "url": "https://d3v1a1s37a9ehq.cloudfront.net"
         }
       ],
       "main_domain": "rfa.org"
