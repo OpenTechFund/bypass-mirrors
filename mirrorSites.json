@@ -8,6 +8,13 @@
           "type": "eotk",
           "updated_at": "2026-12-09 13:47:56.728703+00:00",
           "url": "https://about.rferlo2zxgv23tct66v45s5mecftol5vod3hf4rqbipfp46fqu2q56ad.onion"
+        },
+        {
+          "created_at": "2026-12-09T13:49:02.500167+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2026-12-09T13:49:02.500170+00:00",
+          "url": "https://d3tarq6pmka8bj.cloudfront.net"
         }
       ],
       "main_domain": "about.rferl.org"
