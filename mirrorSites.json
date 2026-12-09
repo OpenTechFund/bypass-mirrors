@@ -2032,11 +2032,11 @@
           "url": "https://www.rfaorg4ob4vj6n45djaaxkkxye4wiwimucbkvzvdsvwf3ebw2ale77yd.onion"
         },
         {
-          "created_at": "2026-12-09T14:37:02.834886+00:00",
+          "created_at": "2026-12-09T17:39:02.593869+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-09T12:05:05.439830+00:00",
-          "url": "https://d39jwfwt3oidf3.cloudfront.net"
+          "updated_at": "2026-12-09T15:07:05.372902+00:00",
+          "url": "https://d6aqvm895lf8d.cloudfront.net"
         }
       ],
       "main_domain": "rfa.org"
