@@ -222,11 +222,11 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2026-12-04T10:31:02.472450+00:00",
+          "created_at": "2026-12-09T14:33:02.795511+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-02T22:33:05.526912+00:00",
-          "url": "https://websibsqgoulqdutu.global.ssl.fastly.net"
+          "updated_at": "2026-12-08T04:25:05.343833+00:00",
+          "url": "https://websixqeeokxmtjtk.global.ssl.fastly.net"
         }
       ],
       "main_domain": "cdn.prod.website-files.com"
@@ -2030,13 +2030,6 @@
           "type": "eotk",
           "updated_at": "2023-03-05 11:19:44.554435+00:00",
           "url": "https://www.rfaorg4ob4vj6n45djaaxkkxye4wiwimucbkvzvdsvwf3ebw2ale77yd.onion"
-        },
-        {
-          "created_at": "2026-12-09T11:33:03.175549+00:00",
-          "proto": "https",
-          "type": "mirror",
-          "updated_at": "2026-12-09T09:01:04.793952+00:00",
-          "url": "https://d156bswh1e1z7v.cloudfront.net"
         }
       ],
       "main_domain": "rfa.org"
