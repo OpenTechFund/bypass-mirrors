@@ -1844,13 +1844,6 @@
           "type": "eotk",
           "updated_at": "2022-03-10 14:15:14.310216+00:00",
           "url": "https://www.ozodi2hi3mzwzrdx2x6mobi2lel6sisajmjcpcbokxb3aflirifprryd.onion"
-        },
-        {
-          "created_at": "2026-12-10T06:27:02.715705+00:00",
-          "proto": "https",
-          "type": "mirror",
-          "updated_at": "2026-12-10T03:47:03.735208+00:00",
-          "url": "https://ozodikozcqzspzego-eacdcsc6b2a5faea.z02.azurefd.net"
         }
       ],
       "main_domain": "ozodi.org"
@@ -2067,11 +2060,11 @@
           "url": "https://www.rferlo2zxgv23tct66v45s5mecftol5vod3hf4rqbipfp46fqu2q56ad.onion"
         },
         {
-          "created_at": "2026-06-17T13:31:02.020403+00:00",
+          "created_at": "2026-12-10T12:51:02.144090+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-06-16T13:18:35.396330+00:00",
-          "url": "https://rferlbryvdgsruipc-h4hpc2f8f8drdxh3.z02.azurefd.net"
+          "updated_at": "2026-10-01T10:28:04.672137+00:00",
+          "url": "https://rferltwgldqzhobfh-dgdce0eteub6akb3.z02.azurefd.net"
         }
       ],
       "main_domain": "rferl.org"
