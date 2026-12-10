@@ -1108,11 +1108,11 @@
           "url": "https://ua.krymr37vzmjc3lzijeokiaaa5scwqdveyeljh6eri4aqjqhkviv446id.onion"
         },
         {
-          "created_at": "2026-06-17T08:43:02.096717+00:00",
+          "created_at": "2026-12-10T21:23:02.106325+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-06-16T14:45:04.685574+00:00",
-          "url": "https://krymrmjvamzufcovs-ete5h9cyc2c4dhef.z02.azurefd.net"
+          "updated_at": "2026-12-10T07:43:04.110927+00:00",
+          "url": "https://krymrzricbphixvku.global.ssl.fastly.net"
         }
       ],
       "main_domain": "ua.krymr.com"
