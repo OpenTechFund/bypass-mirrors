@@ -1989,6 +1989,13 @@
           "type": "eotk",
           "updated_at": "2022-03-10 13:44:23.592332+00:00",
           "url": "https://www.rferlo2zxgv23tct66v45s5mecftol5vod3hf4rqbipfp46fqu2q56ad.onion"
+        },
+        {
+          "created_at": "2026-12-10T21:01:02.105699+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2026-12-10T12:51:04.117819+00:00",
+          "url": "https://rferlpnhyjsqsqbld.global.ssl.fastly.net"
         }
       ],
       "main_domain": "rferl.org"
