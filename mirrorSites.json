@@ -620,25 +620,6 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2022-09-26 16:17:20.240874+00:00",
-          "proto": "tor",
-          "type": "eotk",
-          "updated_at": "2022-09-26 16:18:57.399975+00:00",
-          "url": "https://media.voltron.alhurradmzetclrmc32ljtoo3vcmh3zq7fyzhjz3edhsl6uihwy5trid.onion"
-        },
-        {
-          "created_at": "2026-12-09T06:27:03.358446+00:00",
-          "proto": "https",
-          "type": "mirror",
-          "updated_at": "2026-12-04T03:15:03.678367+00:00",
-          "url": "https://alhuruuatkpkfyqvl.global.ssl.fastly.net"
-        }
-      ],
-      "main_domain": "media.voltron.alhurra.com"
-    },
-    {
-      "available_alternatives": [
-        {
           "created_at": "2022-03-09 12:47:07.586763+00:00",
           "proto": "tor",
           "type": "eotk",
@@ -908,11 +889,11 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2026-12-05T09:43:02.495535+00:00",
+          "created_at": "2026-12-10T13:19:02.630548+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-04T14:03:06.050610+00:00",
-          "url": "https://akamabwspugalzreu-qwfm6ov4uq-ey.a.run.app"
+          "updated_at": "2026-12-09T15:41:05.919618+00:00",
+          "url": "https://akamazdkggjegkxmy-qwfm6ov4uq-ey.a.run.app"
         }
       ],
       "main_domain": "rfe-video-hls-ns.akamaized.net"
@@ -1596,25 +1577,6 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2022-05-11 13:42:20.176022+00:00",
-          "proto": "tor",
-          "type": "eotk",
-          "updated_at": "2022-09-26 16:16:14.563320+00:00",
-          "url": "https://www.elsahabg5h6nmfqogrwkyh4a2hq3vyxyaqeuyx2lshkm7liytcw5d6yd.onion"
-        },
-        {
-          "created_at": "2023-05-09T18:32:14.631328+00:00",
-          "proto": "https",
-          "type": "mirror",
-          "updated_at": "2023-05-09T18:32:14.631339+00:00",
-          "url": "https://dw8afz3giozga.cloudfront.net"
-        }
-      ],
-      "main_domain": "elsaha.com"
-    },
-    {
-      "available_alternatives": [
-        {
           "created_at": "2022-05-25 15:15:12.055057+00:00",
           "proto": "tor",
           "type": "eotk",
@@ -1777,25 +1739,6 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2022-05-11 13:39:14.944816+00:00",
-          "proto": "tor",
-          "type": "eotk",
-          "updated_at": "2022-09-26 16:15:38.990373+00:00",
-          "url": "https://www.maghrebnv63tuoiyjz25q2yqihltiymlhc24thtgzlafdw53zenogtqd.onion"
-        },
-        {
-          "created_at": "2023-05-09T13:20:04.832477+00:00",
-          "proto": "https",
-          "type": "mirror",
-          "updated_at": "2023-05-09T13:20:04.832482+00:00",
-          "url": "https://d2v8y8z2m0g7px.cloudfront.net"
-        }
-      ],
-      "main_domain": "maghrebvoices.com"
-    },
-    {
-      "available_alternatives": [
-        {
           "created_at": "2026-06-22T10:22:04.321425+00:00",
           "proto": "https",
           "type": "mirror",
@@ -1949,25 +1892,6 @@
         }
       ],
       "main_domain": "radiomarsho.com"
-    },
-    {
-      "available_alternatives": [
-        {
-          "created_at": "2022-03-09 12:47:07.565844+00:00",
-          "proto": "tor",
-          "type": "eotk",
-          "updated_at": "2022-09-26 16:15:52.895687+00:00",
-          "url": "https://www.sawa6ewxbjpj2ljny6nct4po2qbpl435buxvv5sczfinybklzycjvvyd.onion"
-        },
-        {
-          "created_at": "2023-05-09T14:55:05.001364+00:00",
-          "proto": "https",
-          "type": "mirror",
-          "updated_at": "2023-05-09T14:55:05.001368+00:00",
-          "url": "https://d1f1oakjkl8ifm.cloudfront.net"
-        }
-      ],
-      "main_domain": "radiosawa.com"
     },
     {
       "available_alternatives": [
