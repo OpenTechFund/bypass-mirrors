@@ -858,11 +858,11 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2026-12-05T12:43:03.248672+00:00",
+          "created_at": "2026-12-10T14:05:02.728962+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-05T01:13:05.318676+00:00",
-          "url": "https://akamadizikfnrnoig-qwfm6ov4uq-ey.a.run.app"
+          "updated_at": "2026-12-10T07:37:05.141258+00:00",
+          "url": "https://akamatdqsniefldep.global.ssl.fastly.net"
         }
       ],
       "main_domain": "rfe-audio-ns.akamaized.net"
