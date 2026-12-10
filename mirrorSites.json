@@ -477,11 +477,11 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2026-12-05T04:19:01.693564+00:00",
+          "created_at": "2026-12-10T08:03:01.896255+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-04T16:43:05.389361+00:00",
-          "url": "https://bbciuphgumcbptxk.global.ssl.fastly.net"
+          "updated_at": "2026-12-09T19:13:05.309219+00:00",
+          "url": "https://bbciydkjbschfcqb.global.ssl.fastly.net"
         }
       ],
       "main_domain": "ichef.bbci.co.uk"
