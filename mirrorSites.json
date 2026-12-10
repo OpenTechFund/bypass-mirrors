@@ -919,11 +919,11 @@
           "url": "https://rfe-video-hls.rferlo2zxgv23tct66v45s5mecftol5vod3hf4rqbipfp46fqu2q56ad.onion"
         },
         {
-          "created_at": "2026-12-05T03:07:02.868652+00:00",
+          "created_at": "2026-12-10T05:55:02.772892+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-04T22:29:05.041408+00:00",
-          "url": "https://rferlycdurhgfizps-qwfm6ov4uq-ey.a.run.app"
+          "updated_at": "2026-12-10T01:27:04.922898+00:00",
+          "url": "https://rferliadzrbhhynzx.global.ssl.fastly.net"
         }
       ],
       "main_domain": "rfe-video-hls.rferl.org"
@@ -2032,11 +2032,11 @@
           "url": "https://www.rfaorg4ob4vj6n45djaaxkkxye4wiwimucbkvzvdsvwf3ebw2ale77yd.onion"
         },
         {
-          "created_at": "2026-12-10T02:51:02.494625+00:00",
+          "created_at": "2026-12-10T05:55:03.192412+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-10T00:19:05.133183+00:00",
-          "url": "https://dkvg650t309p1.cloudfront.net"
+          "updated_at": "2026-12-10T03:23:05.265400+00:00",
+          "url": "https://d2pd1r83tpc0n7.cloudfront.net"
         }
       ],
       "main_domain": "rfa.org"
