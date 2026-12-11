@@ -682,11 +682,11 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2026-12-06T17:41:02.819545+00:00",
+          "created_at": "2026-12-11T19:43:02.701505+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-06T04:55:05.624789+00:00",
-          "url": "https://akamagdqucbzedwfq.global.ssl.fastly.net"
+          "updated_at": "2026-12-11T06:25:05.547710+00:00",
+          "url": "https://akamadfxcnzpnavec.global.ssl.fastly.net"
         }
       ],
       "main_domain": "ocb-audio-ns.akamaized.net"
@@ -1049,7 +1049,15 @@
       "main_domain": "static.dw.com"
     },
     {
-      "available_alternatives": [],
+      "available_alternatives": [
+        {
+          "created_at": "2026-12-11T19:33:02.351567+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2026-12-11T19:33:02.351575+00:00",
+          "url": "https://d3rb7jidsrcbj4.cloudfront.net"
+        }
+      ],
       "main_domain": "stdatavisualprod.blob.core.windows.net"
     },
     {
