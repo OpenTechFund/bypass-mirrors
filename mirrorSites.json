@@ -72,11 +72,11 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2026-12-10T08:51:02.648666+00:00",
+          "created_at": "2026-12-15T11:27:02.677216+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-05T10:41:04.440988+00:00",
-          "url": "https://websifyobxcnrdkhh.global.ssl.fastly.net"
+          "updated_at": "2026-12-10T10:57:04.873675+00:00",
+          "url": "https://websixesinqkghyor.global.ssl.fastly.net"
         }
       ],
       "main_domain": "assets-global.website-files.com"
