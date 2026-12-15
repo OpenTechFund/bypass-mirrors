@@ -846,11 +846,11 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2026-12-10T00:11:02.193980+00:00",
+          "created_at": "2026-12-15T00:39:01.797929+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-04T22:37:05.679935+00:00",
-          "url": "https://akamanrwvzavmewpq.global.ssl.fastly.net"
+          "updated_at": "2026-12-10T02:35:05.819923+00:00",
+          "url": "https://akamarqjdeynyhfrz.global.ssl.fastly.net"
         }
       ],
       "main_domain": "radiodownloaddw-a.akamaihd.net"
