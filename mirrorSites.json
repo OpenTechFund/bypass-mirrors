@@ -222,11 +222,11 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2026-12-14T17:29:02.846368+00:00",
+          "created_at": "2026-12-19T22:01:03.046054+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-13T07:17:05.431359+00:00",
-          "url": "https://websivigjgfuxtnzb.global.ssl.fastly.net"
+          "updated_at": "2026-12-18T09:57:05.109573+00:00",
+          "url": "https://websiusebmbvecuin.global.ssl.fastly.net"
         }
       ],
       "main_domain": "cdn.prod.website-files.com"
