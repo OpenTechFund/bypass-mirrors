@@ -742,11 +742,11 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2026-12-16T01:09:03.127237+00:00",
+          "created_at": "2026-12-21T03:31:03.130028+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-15T22:45:06.047214+00:00",
-          "url": "https://akamatxymlrxzdkzh.global.ssl.fastly.net"
+          "updated_at": "2026-12-21T01:27:05.812318+00:00",
+          "url": "https://akamavebikjfdvzao.global.ssl.fastly.net"
         }
       ],
       "main_domain": "ocb-video-ns.akamaized.net"
