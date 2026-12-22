@@ -1670,11 +1670,11 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2026-10-28T07:49:03.267843+00:00",
+          "created_at": "2026-12-22T23:39:03.696042+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-10-27T22:23:06.042559+00:00",
-          "url": "https://grozaqsxfqbqwdgkj.global.ssl.fastly.net"
+          "updated_at": "2026-12-20T04:55:05.141824+00:00",
+          "url": "https://grozagnqkjxguaapj.global.ssl.fastly.net"
         }
       ],
       "main_domain": "groza.media"
