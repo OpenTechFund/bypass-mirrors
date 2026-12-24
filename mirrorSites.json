@@ -1525,13 +1525,6 @@
           "type": "eotk",
           "updated_at": "2023-12-01 15:25:12.706523+00:00",
           "url": "https://www.darivoaw7yax3xqupowgqshowtkunw3xhwtwz7pxhwdtlur47jzawzad.onion"
-        },
-        {
-          "created_at": "2026-05-19T20:31:04.140899+00:00",
-          "proto": "https",
-          "type": "mirror",
-          "updated_at": "2026-05-19T20:09:04.607244+00:00",
-          "url": "https://d2eo8m9l731qkk.cloudfront.net"
         }
       ],
       "main_domain": "darivoa.com"
