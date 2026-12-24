@@ -1368,6 +1368,13 @@
           "type": "eotk",
           "updated_at": "2022-03-10 14:16:42.850047+00:00",
           "url": "https://www.azathabawufh72p32pkatgc7mamx5cjmulx7qnxxo42dvmib2wsndrqd.onion"
+        },
+        {
+          "created_at": "2026-12-24T04:41:02.147702+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2026-12-24T03:51:03.674104+00:00",
+          "url": "https://azathllphxjqpexzc-cacncvbhc0apb0bq.z02.azurefd.net"
         }
       ],
       "main_domain": "azathabar.com"
