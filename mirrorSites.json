@@ -296,11 +296,11 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2026-12-20T03:53:02.612076+00:00",
+          "created_at": "2026-12-25T06:55:01.963298+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-20T02:37:05.335679+00:00",
-          "url": "https://akamaewlkxkrbkzvs.global.ssl.fastly.net"
+          "updated_at": "2026-12-25T06:23:05.061225+00:00",
+          "url": "https://akamasxekyuzcpxum.global.ssl.fastly.net"
         }
       ],
       "main_domain": "dwvod-rwrtr.akamaized.net"
