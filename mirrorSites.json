@@ -718,11 +718,11 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2026-12-20T22:17:03.551061+00:00",
+          "created_at": "2026-12-25T23:45:03.669986+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-20T20:29:05.736858+00:00",
-          "url": "https://akamatxrfjxxbmjyi.global.ssl.fastly.net"
+          "updated_at": "2026-12-25T22:27:06.436121+00:00",
+          "url": "https://akamavjqtqdctrfvy.global.ssl.fastly.net"
         }
       ],
       "main_domain": "ocb-video-hls-ns.akamaized.net"
