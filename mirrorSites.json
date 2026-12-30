@@ -939,11 +939,11 @@
           "url": "https://rfe-video.rferlo2zxgv23tct66v45s5mecftol5vod3hf4rqbipfp46fqu2q56ad.onion"
         },
         {
-          "created_at": "2026-12-25T05:19:03.123349+00:00",
+          "created_at": "2026-12-30T05:59:03.018510+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-21T04:35:05.580752+00:00",
-          "url": "https://rferlplecbnwuofjn.global.ssl.fastly.net"
+          "updated_at": "2026-12-26T08:13:05.873556+00:00",
+          "url": "https://rferlvyflsctbltgb.global.ssl.fastly.net"
         }
       ],
       "main_domain": "rfe-video.rferl.org"
