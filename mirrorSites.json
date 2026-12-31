@@ -1663,11 +1663,11 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2026-12-29T11:55:03.654904+00:00",
+          "created_at": "2026-12-31T14:19:03.858473+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-26T15:07:05.987169+00:00",
-          "url": "https://grozaqbzbtbqzctvd.global.ssl.fastly.net"
+          "updated_at": "2026-12-29T11:55:06.199921+00:00",
+          "url": "https://grozacwlxitiabjrj.global.ssl.fastly.net"
         }
       ],
       "main_domain": "groza.media"
