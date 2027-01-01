@@ -682,11 +682,11 @@
     {
       "available_alternatives": [
         {
-          "created_at": "2026-12-27T03:23:03.368227+00:00",
+          "created_at": "2027-01-01T04:43:03.289361+00:00",
           "proto": "https",
           "type": "mirror",
-          "updated_at": "2026-12-26T14:53:05.518505+00:00",
-          "url": "https://akamaonqgpjdcwexa.global.ssl.fastly.net"
+          "updated_at": "2026-12-31T16:19:06.172470+00:00",
+          "url": "https://akamaeklomaghewzq.global.ssl.fastly.net"
         }
       ],
       "main_domain": "ocb-audio-ns.akamaized.net"
