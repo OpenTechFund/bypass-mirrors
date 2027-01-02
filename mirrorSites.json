@@ -70,7 +70,15 @@
       "main_domain": "archive.svoboda.org"
     },
     {
-      "available_alternatives": [],
+      "available_alternatives": [
+        {
+          "created_at": "2027-01-02T11:05:03.373490+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:05.720168+00:00",
+          "url": "https://d1pbjttq62ip7s.cloudfront.net"
+        }
+      ],
       "main_domain": "assets-global.website-files.com"
     },
     {
@@ -81,6 +89,13 @@
           "type": "eotk",
           "updated_at": "2022-05-25 15:12:38.853493+00:00",
           "url": "https://audio.rferlo2zxgv23tct66v45s5mecftol5vod3hf4rqbipfp46fqu2q56ad.onion"
+        },
+        {
+          "created_at": "2027-01-02T11:05:02.921501+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:05.614342+00:00",
+          "url": "https://d3i28ukjgzwle5.cloudfront.net"
         }
       ],
       "main_domain": "audio.rferl.org"
@@ -205,11 +220,27 @@
       "main_domain": "burmese.voanews.com"
     },
     {
-      "available_alternatives": [],
+      "available_alternatives": [
+        {
+          "created_at": "2027-01-02T11:05:03.424166+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:06.200134+00:00",
+          "url": "https://d3lsfs1bquu2kf.cloudfront.net"
+        }
+      ],
       "main_domain": "cdn.prod.website-files.com"
     },
     {
-      "available_alternatives": [],
+      "available_alternatives": [
+        {
+          "created_at": "2027-01-02T11:05:03.792802+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:05.278457+00:00",
+          "url": "https://d1z6j7byf6e1ms.cloudfront.net"
+        }
+      ],
       "main_domain": "corp.kaltura.com"
     },
     {
@@ -251,11 +282,27 @@
       "main_domain": "docs.rferl.org"
     },
     {
-      "available_alternatives": [],
+      "available_alternatives": [
+        {
+          "created_at": "2027-01-02T11:05:02.647431+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:06.895735+00:00",
+          "url": "https://d2nfdip1sbuqba.cloudfront.net"
+        }
+      ],
       "main_domain": "dwvod-pckgr.akamaized.net"
     },
     {
-      "available_alternatives": [],
+      "available_alternatives": [
+        {
+          "created_at": "2027-01-02T11:05:02.580263+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:06.546131+00:00",
+          "url": "https://d39nh3mvg56ain.cloudfront.net"
+        }
+      ],
       "main_domain": "dwvod-rwrtr.akamaized.net"
     },
     {
@@ -354,7 +401,15 @@
       "main_domain": "gdb.currenttime.tv"
     },
     {
-      "available_alternatives": [],
+      "available_alternatives": [
+        {
+          "created_at": "2027-01-02T11:05:03.509245+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:05.701439+00:00",
+          "url": "https://d9hz9w3ba58gj.cloudfront.net"
+        }
+      ],
       "main_domain": "gdb.martinoticias.com"
     },
     {
@@ -408,11 +463,27 @@
       "main_domain": "gdb.votvot.tv"
     },
     {
-      "available_alternatives": [],
+      "available_alternatives": [
+        {
+          "created_at": "2027-01-02T11:05:02.530100+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:06.206464+00:00",
+          "url": "https://d9zqlnmrl586v.cloudfront.net"
+        }
+      ],
       "main_domain": "hlsvod.dw.com"
     },
     {
-      "available_alternatives": [],
+      "available_alternatives": [
+        {
+          "created_at": "2027-01-02T11:05:02.593494+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:06.615888+00:00",
+          "url": "https://d2igbu1axqvgzx.cloudfront.net"
+        }
+      ],
       "main_domain": "ichef.bbci.co.uk"
     },
     {
@@ -597,11 +668,27 @@
       "main_domain": "monitor-ru.net"
     },
     {
-      "available_alternatives": [],
+      "available_alternatives": [
+        {
+          "created_at": "2027-01-02T11:05:03.530193+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:06.030334+00:00",
+          "url": "https://d1vjiegybqhops.cloudfront.net"
+        }
+      ],
       "main_domain": "ocb-audio.martinoticias.com"
     },
     {
-      "available_alternatives": [],
+      "available_alternatives": [
+        {
+          "created_at": "2027-01-02T11:05:03.715173+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:06.888474+00:00",
+          "url": "https://drlmpo5ujs3d7.cloudfront.net"
+        }
+      ],
       "main_domain": "ocb-audio-ns.akamaized.net"
     },
     {
@@ -617,19 +704,51 @@
       "main_domain": "ocb.bypasscensorship.org"
     },
     {
-      "available_alternatives": [],
+      "available_alternatives": [
+        {
+          "created_at": "2027-01-02T11:05:03.632019+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:06.059862+00:00",
+          "url": "https://d1pr69fltjaqbf.cloudfront.net"
+        }
+      ],
       "main_domain": "ocb-video-hls.martinoticias.org"
     },
     {
-      "available_alternatives": [],
+      "available_alternatives": [
+        {
+          "created_at": "2027-01-02T11:05:03.758239+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:06.982492+00:00",
+          "url": "https://d39y1cdi20tmzj.cloudfront.net"
+        }
+      ],
       "main_domain": "ocb-video-hls-ns.akamaized.net"
     },
     {
-      "available_alternatives": [],
+      "available_alternatives": [
+        {
+          "created_at": "2027-01-02T11:05:03.655018+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:06.089177+00:00",
+          "url": "https://d2outnohhbueu.cloudfront.net"
+        }
+      ],
       "main_domain": "ocb-video.martinoticias.com"
     },
     {
-      "available_alternatives": [],
+      "available_alternatives": [
+        {
+          "created_at": "2027-01-02T11:05:03.736704+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:06.952502+00:00",
+          "url": "https://d2wiv2xt08d5np.cloudfront.net"
+        }
+      ],
       "main_domain": "ocb-video-ns.akamaized.net"
     },
     {
@@ -725,7 +844,15 @@
       "main_domain": "qa.rferl.org"
     },
     {
-      "available_alternatives": [],
+      "available_alternatives": [
+        {
+          "created_at": "2027-01-02T11:05:02.566801+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:06.539919+00:00",
+          "url": "https://d34aghsgfb1ycp.cloudfront.net"
+        }
+      ],
       "main_domain": "radiodownloaddw-a.akamaihd.net"
     },
     {
@@ -748,6 +875,13 @@
           "type": "eotk",
           "updated_at": "2024-08-13 11:14:58.556663+00:00",
           "url": "https://rfe-audio.rferlo2zxgv23tct66v45s5mecftol5vod3hf4rqbipfp46fqu2q56ad.onion"
+        },
+        {
+          "created_at": "2027-01-02T11:05:03.194303+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:06.682027+00:00",
+          "url": "https://d33c5n3ivjpgeb.cloudfront.net"
         }
       ],
       "main_domain": "rfe-audio.rferl.org"
@@ -784,7 +918,15 @@
       "main_domain": "rfe-video-hls.rferl.org"
     },
     {
-      "available_alternatives": [],
+      "available_alternatives": [
+        {
+          "created_at": "2027-01-02T11:05:03.234794+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:06.909503+00:00",
+          "url": "https://d2ugy3fvhk84ew.cloudfront.net"
+        }
+      ],
       "main_domain": "rfe-video-ns.akamaized.net"
     },
     {
@@ -795,6 +937,13 @@
           "type": "eotk",
           "updated_at": "2024-08-13 11:16:08.751334+00:00",
           "url": "https://rfe-video.rferlo2zxgv23tct66v45s5mecftol5vod3hf4rqbipfp46fqu2q56ad.onion"
+        },
+        {
+          "created_at": "2027-01-02T11:05:03.208555+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:06.688213+00:00",
+          "url": "https://ddbsvvrlwqs8f.cloudfront.net"
         }
       ],
       "main_domain": "rfe-video.rferl.org"
@@ -888,7 +1037,15 @@
       "main_domain": "stage.rferl.org"
     },
     {
-      "available_alternatives": [],
+      "available_alternatives": [
+        {
+          "created_at": "2027-01-02T11:05:02.553626+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:06.533357+00:00",
+          "url": "https://d2eouzlfo3125b.cloudfront.net"
+        }
+      ],
       "main_domain": "static.dw.com"
     },
     {
@@ -992,6 +1149,13 @@
           "type": "eotk",
           "updated_at": "2022-05-25 15:13:15.785309+00:00",
           "url": "https://videoreview.rferlo2zxgv23tct66v45s5mecftol5vod3hf4rqbipfp46fqu2q56ad.onion"
+        },
+        {
+          "created_at": "2027-01-02T11:05:02.960934+00:00",
+          "proto": "https",
+          "type": "mirror",
+          "updated_at": "2027-01-02T11:03:05.658665+00:00",
+          "url": "https://d3p2f5aipa7f4l.cloudfront.net"
         }
       ],
       "main_domain": "videoreview.rferl.org"
